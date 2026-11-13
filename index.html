@@ -2,8 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>🥋 BJJ White Belt Skills Checklist</title>
+<meta name="theme-color" content="#1a1a2e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BJJ">
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{background:#1a1a2e;color:#e0e0e0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.6;padding:16px;max-width:600px;margin:0 auto}
@@ -22,6 +30,13 @@
   .yt-link:hover{background:#e74c3c}
   .tbd{color:#666;font-size:0.8rem;font-style:italic;flex-shrink:0}
   .note{color:#888;font-size:0.75rem;display:block;margin-top:2px}
+  .badges{display:inline-flex;gap:3px;flex-shrink:0}
+  .badges span{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;font-size:0.65rem;font-weight:800;font-family:-apple-system,BlinkMacSystemFont,sans-serif;line-height:1}
+  .b-yb{background:#f4c430;color:#1a1a2e}
+  .b-hr{background:#7e57c2;color:#fff}
+  .legend{display:flex;justify-content:center;gap:16px;margin-top:12px;font-size:0.78rem;color:#aaa;flex-wrap:wrap}
+  .legend>div{display:inline-flex;align-items:center;gap:6px}
+  .legend .b-yb,.legend .b-hr{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;font-size:0.65rem;font-weight:800}
   footer{text-align:center;margin-top:32px;padding:16px 0;border-top:1px solid #333;color:#555;font-size:0.75rem}
 </style>
 </head>
@@ -29,110 +44,132 @@
 <header>
   <h1>🥋 BJJ White Belt Skills Checklist</h1>
   <div class="subtitle">Daruma Dojo Video Guide</div>
+  <div class="legend">
+    <div><span class="b-yb">Y</span> Yellow Belt Test</div>
+    <div><span class="b-hr">H</span> Honors Roll</div>
+  </div>
 </header>
 
 <!-- 🔰 Fundamentals -->
 <div class="category">
   <h2>🔰 Fundamentals</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Tie the Belt Under 10 Seconds</span><a class="yt-link" href="https://www.youtube.com/watch?v=tWMFKSxefus" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/CFefNwoyeuU" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Reverse Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/Mfb09iQ39sk" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Sitting Shrimps</span><a class="yt-link" href="https://www.youtube.com/shorts/iFi65ZuN9ps" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Rainbow Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/uG2w3Hh99aE" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Thread the Needle (Belly) Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/lEjCKWwD82k" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Break Fall</span><a class="yt-link" href="https://www.youtube.com/watch?v=tlUOlwC2CoM" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Technical Stand Up</span><a class="yt-link" href="https://www.youtube.com/watch?v=tlUOlwC2CoM" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Sideways Break Fall</span><a class="yt-link" href="https://www.youtube.com/shorts/h2qIEG80UKU" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Forward Rolls</span><a class="yt-link" href="https://www.youtube.com/shorts/bFY69yj4nmw" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Tie the Belt Under 10 Seconds</span><a class="yt-link" href="https://www.youtube.com/watch?v=tWMFKSxefus" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/CFefNwoyeuU" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Reverse Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/Mfb09iQ39sk" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Sitting Shrimps</span><a class="yt-link" href="https://www.youtube.com/shorts/iFi65ZuN9ps" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Rainbow Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/uG2w3Hh99aE" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Thread the Needle (Belly) Shrimp</span><a class="yt-link" href="https://www.youtube.com/shorts/lEjCKWwD82k" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Break Fall</span><a class="yt-link" href="https://www.youtube.com/watch?v=tlUOlwC2CoM" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Technical Stand Up</span><a class="yt-link" href="https://www.youtube.com/watch?v=tlUOlwC2CoM" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Sideways Break Fall</span><a class="yt-link" href="https://www.youtube.com/shorts/h2qIEG80UKU" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Forward Rolls</span><a class="yt-link" href="https://www.youtube.com/shorts/bFY69yj4nmw" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- 🤼 Takedowns & Escapes -->
 <div class="category">
   <h2>🤼 Takedowns & Escapes</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">2 Takedown Techniques<span class="note">Double Leg + Single Leg</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=rRm0RerKja4" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Standing Headlock Escape</span><a class="yt-link" href="https://www.youtube.com/watch?v=f4BBKGC6HfU" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Headlock Escape from the Ground</span><a class="yt-link" href="https://www.youtube.com/shorts/71YaC5egEkM" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">2 Takedown Techniques<span class="note">Double Leg + Single Leg</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=rRm0RerKja4" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Standing Headlock Escape</span><a class="yt-link" href="https://www.youtube.com/watch?v=f4BBKGC6HfU" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Headlock Escape from the Ground</span><a class="yt-link" href="https://www.youtube.com/shorts/71YaC5egEkM" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- 📌 Proper Pins -->
 <div class="category">
   <h2>📌 Proper Pins</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Mount</span><a class="yt-link" href="https://www.youtube.com/watch?v=KpTuSQKKW5E" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Side Control</span><a class="yt-link" href="https://www.youtube.com/shorts/8MLjpiuvoLk" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Back Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Kesa Gatame</span><a class="yt-link" href="https://www.youtube.com/watch?v=PpGQsPMAFLA" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">North South</span><a class="yt-link" href="https://www.youtube.com/shorts/k3D4l2KWNzY" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Knee on Belly</span><a class="yt-link" href="https://www.youtube.com/shorts/1JhaF2OM2ak" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Mount</span><a class="yt-link" href="https://www.youtube.com/watch?v=KpTuSQKKW5E" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Side Control</span><a class="yt-link" href="https://www.youtube.com/shorts/8MLjpiuvoLk" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Back Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Kesa Gatame</span><a class="yt-link" href="https://www.youtube.com/watch?v=PpGQsPMAFLA" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">North South</span><a class="yt-link" href="https://www.youtube.com/shorts/k3D4l2KWNzY" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Knee on Belly</span><a class="yt-link" href="https://www.youtube.com/shorts/1JhaF2OM2ak" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- ⚔️ Mount Submissions -->
 <div class="category">
   <h2>⚔️ Mount Submissions</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Cross Choke</span><a class="yt-link" href="https://www.youtube.com/watch?v=ajbsyKl6UYc" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/shorts/D42-mJTy-8g" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Americana</span><a class="yt-link" href="https://www.youtube.com/watch?v=O9JWgv755O8" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Cross Choke</span><a class="yt-link" href="https://www.youtube.com/watch?v=ajbsyKl6UYc" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/shorts/D42-mJTy-8g" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Americana</span><a class="yt-link" href="https://www.youtube.com/watch?v=O9JWgv755O8" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- ⚔️ Side Control Submissions -->
 <div class="category">
   <h2>⚔️ Side Control Submissions</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Americana</span><a class="yt-link" href="https://www.youtube.com/shorts/6OF8pgIyv2Y" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Americana</span><a class="yt-link" href="https://www.youtube.com/shorts/6OF8pgIyv2Y" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- ⚔️ Back Control Submissions -->
 <div class="category">
   <h2>⚔️ Back Control Submissions</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">RNC</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Collar Choke</span><a class="yt-link" href="https://www.youtube.com/watch?v=ZHjfYIXgNpg" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">RNC</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Collar Choke</span><a class="yt-link" href="https://www.youtube.com/watch?v=ZHjfYIXgNpg" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/watch?v=geqtjx9h69Y" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- 🛡️ Escapes -->
 <div class="category">
   <h2>🛡️ Escapes</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Side Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=8l0uigh8HXE" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Mount</span><a class="yt-link" href="https://www.youtube.com/watch?v=Ye08X4xjiUk" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Back Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=cgNhJT7jvcY" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Side Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=8l0uigh8HXE" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Mount</span><a class="yt-link" href="https://www.youtube.com/watch?v=Ye08X4xjiUk" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Back Control</span><a class="yt-link" href="https://www.youtube.com/watch?v=cgNhJT7jvcY" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- 🦵 Closed Guard Sweeps -->
 <div class="category">
   <h2>🦵 Closed Guard Sweeps</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Scissor Sweep</span><a href="https://www.youtube.com/watch?v=UBf7uF5x8GQ" target="_blank" class="video-link">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Hip Bump</span><a href="https://www.youtube.com/watch?v=86eSdQYSjxA" target="_blank" class="video-link">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Scissor Sweep</span><a href="https://www.youtube.com/watch?v=UBf7uF5x8GQ" target="_blank" class="video-link">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Hip Bump</span><a href="https://www.youtube.com/watch?v=86eSdQYSjxA" target="_blank" class="video-link">▶ Watch</a></div>
 </div>
 
 <!-- ⚔️ Closed Guard Submissions -->
 <div class="category">
   <h2>⚔️ Closed Guard Submissions</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Cross Choke</span><a href="https://www.youtube.com/watch?v=Krl3t53gVYY" target="_blank" class="video-link">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Triangle</span><a class="yt-link" href="https://www.youtube.com/watch?v=0hhLYZmibQQ" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/watch?v=0hhLYZmibQQ" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Kimura</span><a href="https://www.youtube.com/watch?v=mVkKOPNGvjA" target="_blank" class="video-link">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Cross Choke</span><a href="https://www.youtube.com/watch?v=Krl3t53gVYY" target="_blank" class="video-link">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Triangle</span><a class="yt-link" href="https://www.youtube.com/watch?v=0hhLYZmibQQ" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Armbar</span><a class="yt-link" href="https://www.youtube.com/watch?v=0hhLYZmibQQ" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Kimura</span><a href="https://www.youtube.com/watch?v=mVkKOPNGvjA" target="_blank" class="video-link">▶ Watch</a></div>
 </div>
 
 <!-- 🦶 Open Guard -->
 <div class="category">
   <h2>🦶 Open Guard</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">2 Open Guard Techniques<span class="note">Tripod Sweep + SLX Sweep</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=NxbvgvYQp1I" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">2 Open Guard Techniques<span class="note">Tripod Sweep + SLX Sweep</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=NxbvgvYQp1I" target="_blank">▶ Watch</a></div>
 </div>
 
 <!-- 🔄 Taking the Back -->
 <div class="category">
   <h2>🔄 Taking the Back</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Taking the Back from Closed Guard</span><a href="https://www.youtube.com/watch?v=oikrDJMRoRw" target="_blank" class="video-link">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Taking the Back from Closed Guard</span><a href="https://www.youtube.com/watch?v=oikrDJMRoRw" target="_blank" class="video-link">▶ Watch</a></div>
 </div>
 
 <!-- 🚪 Opening & Passing Guard -->
 <div class="category">
   <h2>🚪 Opening & Passing Guard</h2>
-  <div class="skill"><input type="checkbox"><span class="skill-name">Opening the Closed Guard</span><a class="yt-link" href="https://www.youtube.com/watch?v=GriCLnJOSEs" target="_blank">▶ Watch</a></div>
-  <div class="skill"><input type="checkbox"><span class="skill-name">3 Passing the Guard Techniques<span class="note">6 Essential Passes for White Belts</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=9yJV5odixwU" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">Opening the Closed Guard</span><a class="yt-link" href="https://www.youtube.com/watch?v=GriCLnJOSEs" target="_blank">▶ Watch</a></div>
+  <div class="skill" data-yb data-hr><input type="checkbox"><span class="skill-name">3 Passing the Guard Techniques<span class="note">6 Essential Passes for White Belts</span></span><a class="yt-link" href="https://www.youtube.com/watch?v=9yJV5odixwU" target="_blank">▶ Watch</a></div>
 </div>
 
 <footer>All videos from Daruma Dojo · Built for the mat 🤙</footer>
 
 <script>
+// Inject Yellow Belt / Honors Roll badges based on data attributes
+document.querySelectorAll('.skill').forEach(skill=>{
+  const wrap=document.createElement('span');
+  wrap.className='badges';
+  if(skill.hasAttribute('data-yb')){
+    const b=document.createElement('span');
+    b.className='b-yb';b.textContent='Y';b.title='Yellow Belt Test';
+    wrap.appendChild(b);
+  }
+  if(skill.hasAttribute('data-hr')){
+    const b=document.createElement('span');
+    b.className='b-hr';b.textContent='H';b.title='Honors Roll';
+    wrap.appendChild(b);
+  }
+  const name=skill.querySelector('.skill-name');
+  if(name) skill.insertBefore(wrap,name);
+});
+
 // Persist checkbox state in localStorage
 document.querySelectorAll('input[type=checkbox]').forEach((cb,i)=>{
   const key='bjj-skill-'+i;
